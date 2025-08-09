@@ -1,0 +1,3 @@
+1.) สร้าง database ชื่อ meetroom
+2.) import ไฟล์ database ชื่อ meetroom เข้าไป
+3.) ใช้งานได้เลย!

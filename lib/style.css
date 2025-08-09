@@ -1,0 +1,197 @@
+.right {
+  float: right;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.hover:hover {
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+.checkbox-lg .form-check-input {
+  top: 0.8rem;
+  scale: 1.4;
+  margin-right: 0.7rem;
+}
+
+.checkbox-lg .form-check-label {
+  padding-top: 13px;
+}
+
+.checkbox-xl .form-check-input {
+  top: 1.2rem;
+  scale: 1.7;
+  margin-right: 0.8rem;
+}
+
+.checkbox-xl .form-check-label {
+  padding-top: 19px;
+}
+
+.input-search-wrapper {
+  position: relative;
+}
+
+.input-search-select {
+  width: 100%;
+  position: absolute;
+  overflow: auto;
+  color: #5a6a85;
+  border: 1px solid #dfe5ef;
+  border-radius: 7px;
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  z-index: 999;
+  top: 0;
+  margin-top: 39px;
+  display: inline-block;
+  opacity: 0;
+}
+.input-search-select.active {
+  opacity: 1;
+}
+.input-search-select,
+.input-search-select option {
+  -webkit-appearance: none;
+}
+
+.input-search-select option {
+  cursor: pointer;
+  background-color: white;
+  padding: 6px 14px;
+  overflow: auto;
+}
+
+.input-search-select option:hover {
+  background-color: rgb(244, 250, 255);
+}
+
+.my-container {
+  margin: 0 auto;
+  background-color: #d9d9d9;
+  width: 700px;
+  margin-top: 30px;
+  padding: 10px 60px;
+  padding-bottom: 20px;
+}
+.my-bg {
+  background-color: #d9d9d9;
+}
+
+.all-bg {
+  width: 100%;
+  background-color: #d9d9d9;
+  height: 100%;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+
+.select-menu-wrapper {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.select-menu-wrapper .select-menu {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.select-menu-wrapper .select-menu img {
+  width: 120px;
+  height: 120px;
+}
+
+.mr-2 {
+  margin-right: 12px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.imagepreview-wrapper {
+  margin-bottom: 14px;
+}
+#imagePreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.reservation-table {
+  table-layout: fixed;
+  width: inherit !important;
+}
+.reservation-table td,
+th {
+  width: 150px !important;
+  height: 115px !important;
+  max-width: 150px !important;
+  max-height: 115px !important;
+  min-width: 150px !important;
+  min-height: 115px !important;
+  border: 2px solid black;
+}
+
+.tb-red {
+  font-weight: bold;
+  background-color: #d7282f;
+}
+
+.tb-green {
+  font-weight: bold;
+  background-color: #00bf63;
+}
+
+.reservation-clickable:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+.f-20 {
+  font-size: 20px;
+}
+.f-16 {
+  font-size: 16px;
+}
+
+.big-container {
+  width: 900px;
+}
+
+.reservation-container {
+  width: 900px;
+  padding: 10px 14px;
+}
+.img {
+  width: 100%;
+  height: auto;
+}
+.btn-green {
+  background-color: #7ed957;
+  border: 1px solid #7ed957;
+  padding: 8px 20px;
+}
+
+.btn-green:hover {
+  background-color: #a1e086;
+  border: 1px solid #a1e086;
+}

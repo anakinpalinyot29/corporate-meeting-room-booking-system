@@ -1,0 +1,40 @@
+.table-centered th,
+.table-centered td {
+    text-align: center;
+}
+
+table.table th:first-child,
+table.table td:first-child {
+    font-weight: bold;
+}
+
+.table thead {
+    background-color: #343a40; /* Dark background color for the header row */
+    color: #ffffff; /* Text color for header */
+}
+
+.table th {
+    background-color: #495057; /* Slightly lighter background color for column headers */
+    color: #ffffff; /* Text color for column headers */
+}
+
+.table .available {
+    background-color: #28a745; /* Green background color for available cells */
+    color: #ffffff; /* Text color for available cells */
+}
+
+.table .available:hover {
+    cursor: pointer; /* Make the cursor change to a pointer when the mouse pointer is over an available cell */
+    opacity: 0.8; /* Fade the available cell a bit */
+}
+
+.table .unavailable {
+    background-color: #dc3545; /* Red background color for unavailable cells */
+    color: #ffffff; /* Text color for unavailable cells */
+}
+
+a {
+    text-decoration: none; /* Remove underlines */
+    color: inherit; /* Use the default text color */
+}
+
